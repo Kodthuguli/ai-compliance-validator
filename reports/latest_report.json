@@ -1,0 +1,635 @@
+{
+  "generated_at": "2026-01-18T09:23:04.640260",
+  "summary": {
+    "total_invoices": 21,
+    "passed": 0,
+    "failed": 14,
+    "review_required": 7,
+    "escalations": 7
+  },
+  "reports": [
+    {
+      "invoice_id": "INV-2024-0001",
+      "final_status": "REVIEW",
+      "confidence_score": 0.6,
+      "escalate_to_human": true,
+      "recommended_action": "Manual review required.",
+      "reasoning_summary": "Based on the provided information, I will analyze the compliance issues and suggest a course of action.\n\n**Ambiguity or Conflict:**\nThe compliance issues are not ambiguous, but there is a conflict between the GST and TDS calculations. The invoice amount is \u20b9590,000, and the expected GST amount is \u20b90.0, but the found GST amount is \u20b990,000.0. This indicates a discrepancy in the GST calculation.\n\n**Correct Action:**\nTo resolve the compliance issues, the following actions should be taken:\n\n1. **Verify GST rate and tax calculation**: The GST rate and tax calculation should be reviewed to ensure that the correct rate is applied and the calculation is accurate.\n2. **Recalculate TDS as per applicable section**: The TDS should be recalculated as per the applicable section, and it should be ensured that the GST treatment is correct.\n3. **Obtain appropriate management approval**: Since the invoice value exceeds \u20b95,00,000, the high-value invoice lacks mandatory approval. The management should be informed, and the necessary approval should be obtained.\n\n**Confidence Level:**\nBased on the information provided, I would recommend a confidence level of 80%. This is because the GST and TDS calculations are conflicting, and there is a possibility that the calculations are incorrect. However, the confidence level can be increased to 90% if the GST and TDS calculations are verified and confirmed to be accurate.\n\n**Additional Recommendations:**\n\n* The GST and TDS calculations should be reviewed and verified by a senior compliance officer to ensure accuracy.\n* The management should be informed about the high-value invoice and the necessary approval should be obtained.\n* The invoice should be revised to reflect the correct GST and TDS amounts, and the revised invoice should be approved by the management.\n\n**Confidence Level Breakdown:**\n\n* GST calculation: 70% (due to the discrepancy in the GST amount)\n* TDS calculation: 80% (due to the possibility of incorrect calculation)\n* Management approval: 90% (since the management should be informed and approval should be obtained)\n\nOverall, the confidence level is 80% due to the conflicting GST and TDS calculations. However, the confidence level can be increased to 90% if the calculations are verified and confirmed to be accurate. Additionally, GST portal validation indicates potential issues with the seller GSTIN.",
+      "violations": [
+        {
+          "code": "GST_CALCULATION_MISMATCH",
+          "category": "C",
+          "rule_id": "C3",
+          "severity": "HIGH",
+          "description": "GST amount mismatch. Expected 0.0, found 90000.0.",
+          "suggested_action": "Verify GST rate and tax calculation."
+        },
+        {
+          "code": "TDS_AMOUNT_MISMATCH",
+          "category": "D",
+          "rule_id": "D10",
+          "severity": "HIGH",
+          "description": "TDS mismatch. Expected 59000.0, found 0.0.",
+          "suggested_action": "Recalculate TDS as per applicable section and ensure GST treatment is correct."
+        },
+        {
+          "code": "MISSING_HIGH_VALUE_APPROVAL",
+          "category": "E",
+          "rule_id": "E6",
+          "severity": "HIGH",
+          "description": "High-value invoice (> \u20b95,00,000) lacks mandatory approval.",
+          "suggested_action": "Obtain appropriate management approval."
+        }
+      ],
+      "generated_at": "2026-01-18T09:23:04.640260"
+    },
+    {
+      "invoice_id": "INV-2024-0002",
+      "final_status": "FAIL",
+      "confidence_score": 0.7,
+      "escalate_to_human": false,
+      "recommended_action": "Reject invoice or request clarification.",
+      "reasoning_summary": "**Compliance Analysis**\n\nBased on the provided invoice (INV-2024-0002) with an amount of 47250.0, two violations have been identified:\n\n1. **GST Calculation Mismatch**: The expected GST amount is 0.0, but the actual GST amount found is 2250.0. This indicates a discrepancy in the GST calculation.\n2. **TDS Amount Mismatch**: The expected TDS amount is 4725.0, but the actual TDS amount found is 0.0. This suggests that TDS has not been deducted or calculated correctly.\n\n**Ambiguity or Conflict**\n\nThe compliance is ambiguous or conflicting because the GST calculation and TDS deduction appear to be incorrect. The GST amount is higher than expected, and TDS is not deducted at all. This could be due to incorrect application of GST rates, incorrect TDS rates, or incorrect calculation of tax amounts.\n\n**Recommended Action**\n\nTo resolve these issues, the following actions are recommended:\n\n1. **Verify GST Rate and Tax Calculation**: Review the GST rate applied and recalculate the GST amount to ensure accuracy.\n2. **Recalculate TDS as per Applicable Section**: Identify the applicable TDS section and recalculate the TDS amount to ensure compliance.\n3. **Ensure GST Treatment is Correct**: Verify that the GST treatment is correct, including the application of GST rates and the calculation of GST amounts.\n\n**Confidence Level**\n\nBased on the analysis, I would recommend a confidence level of **Medium** (50-70%) for the recommended actions. This is because the compliance issues are significant, but the root cause of the issues is not explicitly stated. Further investigation and analysis are required to determine the correct course of action.\n\n**Confidence Level Rationale**\n\n* The GST calculation mismatch and TDS amount mismatch are significant issues that require attention.\n* The expected and actual values are clearly stated, but the root cause of the issues is not explicitly stated.\n* Further investigation and analysis are required to determine the correct course of action.\n\n**Confidence Level Recommendation**\n\nBased on the analysis, I recommend a confidence level of Medium (50-70%) for the recommended actions. This reflects the need for further investigation and analysis to determine the correct course of action. Additionally, GST portal validation indicates potential issues with the seller GSTIN.",
+      "violations": [
+        {
+          "code": "GST_CALCULATION_MISMATCH",
+          "category": "C",
+          "rule_id": "C3",
+          "severity": "HIGH",
+          "description": "GST amount mismatch. Expected 0.0, found 2250.0.",
+          "suggested_action": "Verify GST rate and tax calculation."
+        },
+        {
+          "code": "TDS_AMOUNT_MISMATCH",
+          "category": "D",
+          "rule_id": "D10",
+          "severity": "HIGH",
+          "description": "TDS mismatch. Expected 4725.0, found 0.0.",
+          "suggested_action": "Recalculate TDS as per applicable section and ensure GST treatment is correct."
+        }
+      ],
+      "generated_at": "2026-01-18T09:23:04.640260"
+    },
+    {
+      "invoice_id": "INV-2024-0003",
+      "final_status": "FAIL",
+      "confidence_score": 0.7,
+      "escalate_to_human": false,
+      "recommended_action": "Reject invoice or request clarification.",
+      "reasoning_summary": "Based on the provided information, I will analyze the compliance issues and provide recommendations.\n\n**Ambiguity/Conflicting Compliance:**\nThe given invoice has two compliance issues:\n\n1. **GST Calculation Mismatch**: The expected GST amount is 0.0, but the found GST amount is 36000.0. This indicates that the GST calculation is incorrect.\n2. **TDS Amount Mismatch**: The expected TDS amount is 23600.0, but the found TDS amount is 0.0. This suggests that the TDS calculation is incorrect.\n\nThe ambiguity lies in the fact that both GST and TDS calculations are incorrect, but the expected values are different. This could be due to incorrect tax rates, incorrect tax treatment, or incorrect calculation of tax amounts.\n\n**Correct Action:**\nTo resolve these compliance issues, I recommend the following actions:\n\n1. **Verify GST Rate and Tax Calculation**: Review the GST rate and tax calculation to ensure that it is correct. Check if the GST rate is applicable to the invoice and if the tax calculation is accurate.\n2. **Recalculate TDS as per Applicable Section**: Recalculate the TDS amount as per the applicable section and ensure that the GST treatment is correct. This may involve reviewing the TDS rate, tax treatment, and other relevant factors.\n3. **Ensure GST Treatment is Correct**: Verify that the GST treatment is correct and that the GST amount is correctly calculated. This may involve reviewing the GST registration, GST rate, and other relevant factors.\n\n**Confidence Level:**\nBased on the provided information, I would recommend a **Medium** confidence level for the recommended actions. This is because the compliance issues are significant, but the expected values are different, which could indicate a complex issue that requires further investigation.\n\n**Confidence Level Breakdown:**\n\n* **GST Calculation Mismatch**: High confidence (8/10) that the GST calculation is incorrect.\n* **TDS Amount Mismatch**: High confidence (8/10) that the TDS calculation is incorrect.\n* **Correct Action**: Medium confidence (5/10) that the recommended actions will resolve the compliance issues.\n\nOverall, I would recommend a **Medium** confidence level (5/10) for the recommended actions, as the compliance issues are significant, but the expected values are different, which could indicate a complex issue that requires further investigation. Additionally, GST portal validation indicates potential issues with the seller GSTIN.",
+      "violations": [
+        {
+          "code": "GST_CALCULATION_MISMATCH",
+          "category": "C",
+          "rule_id": "C3",
+          "severity": "HIGH",
+          "description": "GST amount mismatch. Expected 0.0, found 36000.0.",
+          "suggested_action": "Verify GST rate and tax calculation."
+        },
+        {
+          "code": "TDS_AMOUNT_MISMATCH",
+          "category": "D",
+          "rule_id": "D10",
+          "severity": "HIGH",
+          "description": "TDS mismatch. Expected 23600.0, found 0.0.",
+          "suggested_action": "Recalculate TDS as per applicable section and ensure GST treatment is correct."
+        }
+      ],
+      "generated_at": "2026-01-18T09:23:04.640260"
+    },
+    {
+      "invoice_id": "INV-2024-0004",
+      "final_status": "FAIL",
+      "confidence_score": 0.7,
+      "escalate_to_human": false,
+      "recommended_action": "Reject invoice or request clarification.",
+      "reasoning_summary": "**Compliance Analysis:**\n\nBased on the provided invoice (INV-2024-0004) with an amount of 17850.0, we have two high-severity violations:\n\n1. **GST Calculation Mismatch (GST_CALCULATION_MISMATCH)**: The expected GST amount is 0.0, but the found GST amount is 850.0. This indicates a discrepancy in the GST calculation.\n2. **TDS Amount Mismatch (TDS_AMOUNT_MISMATCH)**: The expected TDS amount is 1785.0, but the found TDS amount is 0.0. This suggests that the TDS calculation is incorrect.\n\n**Ambiguity or Conflict:**\n\nThe compliance is ambiguous because the GST calculation and TDS calculation are conflicting. If the GST amount is 850.0, it implies that the supplier is liable to pay GST on the invoice amount. However, the TDS amount is expected to be 1785.0, which is a significant amount. This suggests that the supplier might be liable to deduct TDS on the invoice amount, which is not possible if GST is already being charged.\n\n**Recommended Action:**\n\nTo resolve the compliance issues, the following actions are recommended:\n\n1. **Verify GST Rate and Tax Calculation**: The supplier should review the GST rate and tax calculation to ensure that it is accurate and compliant with the GST laws.\n2. **Recalculate TDS as per Applicable Section**: The supplier should recalculate the TDS amount as per the applicable section (Section 194C or Section 194H, etc.) and ensure that it is correctly deducted and deposited.\n3. **Ensure GST Treatment is Correct**: The supplier should ensure that the GST treatment is correct and that the GST amount is correctly calculated and charged.\n\n**Confidence Level:**\n\nBased on the analysis, I would recommend a confidence level of 80%. This is because the compliance issues are significant, and there is a possibility that the supplier might have made an error in the GST calculation or TDS calculation. However, without further investigation, it is difficult to determine the exact cause of the compliance issues.\n\n**Additional Recommendations:**\n\nTo ensure compliance, it is recommended that the supplier:\n\n1. **Review the GST registration and TAN**: Ensure that the GST registration and TAN are valid and up-to-date.\n2. **Verify the invoice details**: Verify the invoice details, including the invoice date, invoice number, and invoice amount, to ensure that they are accurate and compliant with the GST laws.\n3. **Consult a tax professional**: Consult a tax professional to ensure that the GST calculation and TDS calculation are accurate and compliant with the GST laws. Additionally, GST portal validation indicates potential issues with the seller GSTIN.",
+      "violations": [
+        {
+          "code": "GST_CALCULATION_MISMATCH",
+          "category": "C",
+          "rule_id": "C3",
+          "severity": "HIGH",
+          "description": "GST amount mismatch. Expected 0.0, found 850.0.",
+          "suggested_action": "Verify GST rate and tax calculation."
+        },
+        {
+          "code": "TDS_AMOUNT_MISMATCH",
+          "category": "D",
+          "rule_id": "D10",
+          "severity": "HIGH",
+          "description": "TDS mismatch. Expected 1785.0, found 0.0.",
+          "suggested_action": "Recalculate TDS as per applicable section and ensure GST treatment is correct."
+        }
+      ],
+      "generated_at": "2026-01-18T09:23:04.640260"
+    },
+    {
+      "invoice_id": "INV-2024-0005",
+      "final_status": "FAIL",
+      "confidence_score": 0.7,
+      "escalate_to_human": false,
+      "recommended_action": "Reject invoice or request clarification.",
+      "reasoning_summary": "**Compliance Analysis:**\n\nBased on the provided invoice (INV-2024-0005) with an amount of \u20b9 413,000, there are two significant compliance issues:\n\n1. **GST Calculation Mismatch (Code: GST_CALCULATION_MISMATCH)**:\n   - The expected GST amount is 0.0, but the actual GST amount found is \u20b9 63,000.0.\n   - This discrepancy suggests that the GST rate applied to the invoice is incorrect or the tax calculation is flawed.\n\n2. **TDS Amount Mismatch (Code: TDS_AMOUNT_MISMATCH)**:\n   - The expected TDS amount is \u20b9 41,300.0, but the actual TDS amount found is 0.0.\n   - This discrepancy indicates that the TDS calculation or the applicable section is incorrect.\n\n**Ambiguity or Conflict:**\nThere is a clear conflict between the expected and actual GST and TDS amounts. The GST amount is significantly higher than expected, while the TDS amount is entirely missing. This conflict requires a thorough review of the GST rate, tax calculation, and TDS calculation to identify the root cause.\n\n**Recommended Action:**\nTo resolve these compliance issues, I recommend the following steps:\n\n1. **Verify GST Rate and Tax Calculation:**\n   - Review the GST rate applied to the invoice to ensure it is correct.\n   - Recalculate the GST amount based on the correct rate and tax calculation.\n\n2. **Recalculate TDS as per Applicable Section:**\n   - Identify the applicable section for TDS calculation (e.g., Section 194C, 194H, etc.).\n   - Recalculate the TDS amount based on the correct section and applicable rates.\n\n3. **Ensure GST Treatment is Correct:**\n   - Verify that the GST treatment (e.g., CGST, SGST, IGST) is correct and applied correctly.\n\n**Confidence Level:**\nBased on the provided information, I would assign a confidence level of **Medium (60-70%)** to the recommended actions. This is because there are two significant compliance issues, and the root cause of the discrepancies is not immediately clear. A thorough review of the GST rate, tax calculation, and TDS calculation is required to ensure accurate compliance.\n\n**Additional Recommendations:**\n\n- Conduct a thorough review of the GST rate and tax calculation to ensure accuracy.\n- Verify the TDS calculation and applicable section to ensure compliance.\n- Ensure that the GST treatment is correct and applied correctly.\n- Consider consulting with a tax expert or seeking additional guidance if necessary. Additionally, GST portal validation indicates potential issues with the seller GSTIN.",
+      "violations": [
+        {
+          "code": "GST_CALCULATION_MISMATCH",
+          "category": "C",
+          "rule_id": "C3",
+          "severity": "HIGH",
+          "description": "GST amount mismatch. Expected 0.0, found 63000.0.",
+          "suggested_action": "Verify GST rate and tax calculation."
+        },
+        {
+          "code": "TDS_AMOUNT_MISMATCH",
+          "category": "D",
+          "rule_id": "D10",
+          "severity": "HIGH",
+          "description": "TDS mismatch. Expected 41300.0, found 0.0.",
+          "suggested_action": "Recalculate TDS as per applicable section and ensure GST treatment is correct."
+        }
+      ],
+      "generated_at": "2026-01-18T09:23:04.640260"
+    },
+    {
+      "invoice_id": "INV-2024-0006",
+      "final_status": "FAIL",
+      "confidence_score": 0.7,
+      "escalate_to_human": false,
+      "recommended_action": "Reject invoice or request clarification.",
+      "reasoning_summary": "**Compliance Analysis**\n\nBased on the provided invoice details and violations, the following compliance issues are identified:\n\n1. **GST Calculation Mismatch**: The expected GST amount is 0.0, but the actual GST amount found is 54,000.0. This indicates a discrepancy in the GST calculation.\n2. **TDS Amount Mismatch**: The expected TDS amount is 35,400.0, but the actual TDS amount found is 0.0. This suggests that the TDS calculation is incorrect or not applied.\n\n**Conflicting Compliance Issues**\n\nThe GST calculation and TDS amount mismatches are conflicting compliance issues. The GST calculation mismatch indicates that the GST rate and tax calculation may be incorrect, which could lead to an incorrect TDS calculation. On the other hand, the TDS amount mismatch suggests that the TDS calculation is incorrect or not applied, which could also affect the GST calculation.\n\n**Recommendation**\n\nTo resolve the compliance issues, the following actions are recommended:\n\n1. **Verify GST Rate and Tax Calculation**: Recalculate the GST amount using the correct GST rate and tax calculation to ensure that the GST amount is accurate.\n2. **Recalculate TDS as per Applicable Section**: Recalculate the TDS amount as per the applicable section and ensure that the GST treatment is correct.\n3. **Reconcile GST and TDS Amounts**: Reconcile the GST and TDS amounts to ensure that they are accurate and compliant with the applicable laws and regulations.\n\n**Confidence Level**\n\nBased on the analysis, the confidence level for the recommended actions is **Medium** (60-70%). This is because the compliance issues are complex and require a thorough review of the GST and TDS calculations to ensure accuracy and compliance.\n\n**Reasoning**\n\nThe confidence level is medium because:\n\n* The GST calculation mismatch and TDS amount mismatch are conflicting compliance issues that require a thorough review of the GST and TDS calculations.\n* The GST rate and tax calculation may be incorrect, which could lead to an incorrect TDS calculation.\n* The TDS calculation may not be applied correctly, which could also affect the GST calculation.\n* A thorough review of the GST and TDS calculations is required to ensure accuracy and compliance.\n\nTherefore, a medium confidence level is assigned to the recommended actions, indicating that while the actions are likely to resolve the compliance issues, there is still a risk of errors or omissions that may require further review and correction. Additionally, GST portal validation indicates potential issues with the seller GSTIN.",
+      "violations": [
+        {
+          "code": "GST_CALCULATION_MISMATCH",
+          "category": "C",
+          "rule_id": "C3",
+          "severity": "HIGH",
+          "description": "GST amount mismatch. Expected 0.0, found 54000.0.",
+          "suggested_action": "Verify GST rate and tax calculation."
+        },
+        {
+          "code": "TDS_AMOUNT_MISMATCH",
+          "category": "D",
+          "rule_id": "D10",
+          "severity": "HIGH",
+          "description": "TDS mismatch. Expected 35400.0, found 0.0.",
+          "suggested_action": "Recalculate TDS as per applicable section and ensure GST treatment is correct."
+        }
+      ],
+      "generated_at": "2026-01-18T09:23:04.640260"
+    },
+    {
+      "invoice_id": "INV-2024-0007",
+      "final_status": "REVIEW",
+      "confidence_score": 0.6,
+      "escalate_to_human": true,
+      "recommended_action": "Manual review required.",
+      "reasoning_summary": "**Compliance Analysis:**\n\nBased on the provided invoice (INV-2024-0007) and the list of violations, we can identify the following areas of ambiguity or conflict:\n\n1. **Missing Seller GSTIN (Violation code: MISSING_SELLER_GSTIN)**: This is a high-severity violation, indicating that the seller's GSTIN is missing on the invoice. However, without further information, it is unclear whether the seller is registered for GST or not. If the seller is not registered, they may not be required to provide a GSTIN. Nevertheless, this is a critical compliance issue that needs to be addressed.\n\n2. **Line Item Calculation Mismatch (Violation code: LINE_ITEM_CALCULATION_MISMATCH)**: This medium-severity violation indicates that the line item 1 amount is mismatched. The expected amount is \u20b98,500.00, but the actual amount is \u20b90.00. This discrepancy suggests that either the quantity or unit price of the item is incorrect. However, without more information, it is unclear which one is incorrect.\n\n3. **Total Amount Mismatch (Violation code: TOTAL_AMOUNT_MISMATCH)**: This medium-severity violation indicates that the total amount on the invoice is mismatched. The expected amount is \u20b90.00, but the actual amount is \u20b97,09,750.00. This discrepancy suggests that there may be an error in the rounding or total computation.\n\n4. **Missing High-Value Approval (Violation code: MISSING_HIGH_VALUE_APPROVAL)**: This high-severity violation indicates that the invoice value exceeds \u20b95,00,000 and lacks mandatory approval. This is a critical compliance issue that needs to be addressed.\n\n**Recommended Action:**\n\nTo resolve these compliance issues, I recommend the following actions:\n\n1. **Verify Seller GSTIN**: Obtain a valid GSTIN from the seller, if they are registered for GST.\n2. **Verify Line Item Calculations**: Review the quantity and unit price of the item to ensure that the calculations are accurate.\n3. **Verify Total Amount Computation**: Review the rounding and total computation to ensure that the total amount is accurate.\n4. **Obtain High-Value Approval**: Obtain the necessary management approval for the high-value invoice.\n\n**Confidence Level:**\n\nBased on the available information, I would assign a confidence level of 80% to the recommended actions. This is because there are some ambiguities and conflicts in the compliance issues, and further investigation may be required to resolve them.\n\nHowever, I would assign a confidence level of 90% to the following specific actions:\n\n1. **Verify Seller GSTIN**: This action is critical, and obtaining a valid GSTIN from the seller is essential.\n2. **Obtain High-Value Approval**: This action is also critical, and obtaining the necessary management approval is essential.\n\nThe remaining actions (verifying line item calculations and total amount computation) have a lower confidence level due to the ambiguities and conflicts in the compliance issues.",
+      "violations": [
+        {
+          "code": "MISSING_SELLER_GSTIN",
+          "category": "A",
+          "rule_id": "A6",
+          "severity": "HIGH",
+          "description": "Seller GSTIN is missing on the invoice.",
+          "suggested_action": "Obtain a valid GSTIN from the seller."
+        },
+        {
+          "code": "LINE_ITEM_CALCULATION_MISMATCH",
+          "category": "C",
+          "rule_id": "C1",
+          "severity": "MEDIUM",
+          "description": "Line item 1 amount mismatch. Expected 8500.0, found 0.0.",
+          "suggested_action": "Verify quantity and unit price calculations."
+        },
+        {
+          "code": "TOTAL_AMOUNT_MISMATCH",
+          "category": "C",
+          "rule_id": "C5",
+          "severity": "MEDIUM",
+          "description": "Total amount mismatch. Expected 0.0, found 709750.0.",
+          "suggested_action": "Verify rounding and total computation."
+        },
+        {
+          "code": "MISSING_HIGH_VALUE_APPROVAL",
+          "category": "E",
+          "rule_id": "E6",
+          "severity": "HIGH",
+          "description": "High-value invoice (> \u20b95,00,000) lacks mandatory approval.",
+          "suggested_action": "Obtain appropriate management approval."
+        }
+      ],
+      "generated_at": "2026-01-18T09:23:04.640260"
+    },
+    {
+      "invoice_id": "INV-2024-0008",
+      "final_status": "FAIL",
+      "confidence_score": 0.7,
+      "escalate_to_human": false,
+      "recommended_action": "Reject invoice or request clarification.",
+      "reasoning_summary": "Based on the provided information, I can analyze the compliance issues.\n\n**Ambiguity/Conflict:**\nThe compliance is ambiguous or conflicting in the following areas:\n\n1. **GST Calculation:** The expected GST amount is 0.0, but the found GST amount is 8100.0. This discrepancy suggests that either the GST rate is incorrect or the tax calculation is incorrect. The suggested action is to verify the GST rate and tax calculation.\n\n2. **TDS Calculation:** The expected TDS amount is 5310.0, but the found TDS amount is 0.0. This discrepancy suggests that either the TDS rate is incorrect or the tax calculation is incorrect. The suggested action is to recalculate TDS as per applicable section and ensure GST treatment is correct.\n\n**Correct Action:**\nTo resolve the compliance issues, I recommend the following actions:\n\n1. **Verify GST Rate and Tax Calculation:** Ensure that the GST rate applied is correct and the tax calculation is accurate. If necessary, consult the GST law or seek guidance from a tax expert.\n\n2. **Recalculate TDS:** Recalculate the TDS amount as per the applicable section of the Income-tax Act, 1961. Ensure that the GST treatment is correct and does not affect the TDS calculation.\n\n**Confidence Level:**\nBased on the provided information, I suggest a confidence level of 70%. This is because the compliance issues are significant (HIGH severity), and the suggested actions require verification and recalculation, which may involve some uncertainty. However, with proper verification and recalculation, the compliance issues can be resolved.\n\n**Additional Recommendations:**\n\n1. **Review GST and TDS Rules:** Review the GST and TDS rules to ensure that the compliance issues are addressed and the correct actions are taken.\n\n2. **Consult Tax Expert:** If necessary, consult a tax expert or seek guidance from the tax authorities to ensure that the compliance issues are resolved correctly.\n\n3. **Document Compliance:** Document the compliance issues, the actions taken, and the results to ensure that the compliance issues are properly addressed and that the necessary records are maintained. Additionally, GST portal validation indicates potential issues with the seller GSTIN.",
+      "violations": [
+        {
+          "code": "GST_CALCULATION_MISMATCH",
+          "category": "C",
+          "rule_id": "C3",
+          "severity": "HIGH",
+          "description": "GST amount mismatch. Expected 0.0, found 8100.0.",
+          "suggested_action": "Verify GST rate and tax calculation."
+        },
+        {
+          "code": "TDS_AMOUNT_MISMATCH",
+          "category": "D",
+          "rule_id": "D10",
+          "severity": "HIGH",
+          "description": "TDS mismatch. Expected 5310.0, found 0.0.",
+          "suggested_action": "Recalculate TDS as per applicable section and ensure GST treatment is correct."
+        }
+      ],
+      "generated_at": "2026-01-18T09:23:04.640260"
+    },
+    {
+      "invoice_id": "INV-2024-0009",
+      "final_status": "REVIEW",
+      "confidence_score": 0.6,
+      "escalate_to_human": true,
+      "recommended_action": "Manual review required.",
+      "reasoning_summary": "Based on the provided information, I will analyze the compliance issues and suggest a course of action.\n\n**Ambiguity or Conflict:**\nThe compliance issues are clear, but there is a potential conflict between the GST and TDS calculations. The GST amount is calculated as \u20b981,000.0, which is significantly higher than expected (\u20b90.0). On the other hand, the TDS amount is calculated as \u20b90.0, which is lower than expected (\u20b953,100.0). This discrepancy may indicate a misunderstanding of the applicable GST and TDS rates or a calculation error.\n\n**Correct Action:**\nTo resolve the compliance issues, I recommend the following actions:\n\n1. **Verify GST rate and tax calculation**: Review the GST rate and tax calculation to ensure that it is correct and compliant with the applicable laws and regulations.\n2. **Recalculate TDS as per applicable section**: Recalculate the TDS amount as per the applicable section (e.g., Section 194C or Section 194J) and ensure that it is correctly deducted and deposited.\n3. **Obtain high-value invoice approval**: Obtain the necessary management approval for the high-value invoice (\u20b95,31,000.0).\n\n**Confidence Level:**\nBased on the provided information, I would assign a confidence level of **Medium** (60-70%) to the recommended actions. This is because there is a potential conflict between the GST and TDS calculations, and further investigation is required to ensure that the compliance issues are resolved correctly.\n\n**Additional Recommendations:**\n\n* Review the invoice details and ensure that all necessary information is accurate and complete.\n* Verify that the GST and TDS rates are correctly applied and calculated.\n* Ensure that the TDS amount is correctly deducted and deposited as per the applicable laws and regulations.\n* Obtain the necessary management approval for the high-value invoice.\n\nBy following these recommendations, the compliance issues can be resolved, and the invoice can be processed correctly. Additionally, GST portal validation indicates potential issues with the seller GSTIN.",
+      "violations": [
+        {
+          "code": "GST_CALCULATION_MISMATCH",
+          "category": "C",
+          "rule_id": "C3",
+          "severity": "HIGH",
+          "description": "GST amount mismatch. Expected 0.0, found 81000.0.",
+          "suggested_action": "Verify GST rate and tax calculation."
+        },
+        {
+          "code": "TDS_AMOUNT_MISMATCH",
+          "category": "D",
+          "rule_id": "D10",
+          "severity": "HIGH",
+          "description": "TDS mismatch. Expected 53100.0, found 0.0.",
+          "suggested_action": "Recalculate TDS as per applicable section and ensure GST treatment is correct."
+        },
+        {
+          "code": "MISSING_HIGH_VALUE_APPROVAL",
+          "category": "E",
+          "rule_id": "E6",
+          "severity": "HIGH",
+          "description": "High-value invoice (> \u20b95,00,000) lacks mandatory approval.",
+          "suggested_action": "Obtain appropriate management approval."
+        }
+      ],
+      "generated_at": "2026-01-18T09:23:04.640260"
+    },
+    {
+      "invoice_id": "INV-2024-0010",
+      "final_status": "REVIEW",
+      "confidence_score": 0.6,
+      "escalate_to_human": true,
+      "recommended_action": "Manual review required.",
+      "reasoning_summary": "**Compliance Analysis:**\n\nBased on the provided invoice (INV-2024-0010) and the listed violations, there are three primary areas of concern:\n\n1. **GST Calculation Mismatch (Violation code: GST_CALCULATION_MISMATCH)**: The expected GST amount is 0.0, but the actual GST amount found is 90000.0. This discrepancy suggests a potential error in the GST rate or tax calculation. To resolve this, the GST rate and tax calculation should be verified.\n\n2. **TDS Amount Mismatch (Violation code: TDS_AMOUNT_MISMATCH)**: The expected TDS amount is 59000.0, but the actual TDS amount found is 0.0. This discrepancy indicates that the TDS calculation may not be accurate. To resolve this, the TDS should be recalculated as per the applicable section, and it should be ensured that the GST treatment is correct.\n\n3. **Missing High-Value Approval (Violation code: MISSING_HIGH_VALUE_APPROVAL)**: The invoice amount is greater than \u20b95,00,000, but it lacks mandatory approval. To resolve this, the appropriate management approval should be obtained.\n\n**Conflicting Compliance:**\n\nThere is a potential conflict between the GST calculation and TDS calculation. The GST calculation suggests that the GST amount is 90000.0, which is a significant portion of the invoice amount (590000.0). However, the TDS amount is expected to be 59000.0, which is also a significant portion of the invoice amount. This conflict may indicate that the GST and TDS calculations are not aligned, and further investigation is required to resolve this discrepancy.\n\n**Recommendation:**\n\nTo resolve the compliance issues, the following actions should be taken:\n\n1. Verify the GST rate and tax calculation to ensure accuracy.\n2. Recalculate the TDS as per the applicable section and ensure that the GST treatment is correct.\n3. Obtain the appropriate management approval for the high-value invoice.\n\n**Confidence Level:**\n\nBased on the provided information, I would recommend a confidence level of 70%. This is because there are multiple compliance issues, and the conflict between the GST and TDS calculations may indicate a more complex issue that requires further investigation. However, the recommended actions are clear, and with proper verification and recalculations, the compliance issues can be resolved.\n\n**Action Plan:**\n\n1. Verify the GST rate and tax calculation.\n2. Recalculate the TDS as per the applicable section.\n3. Obtain the appropriate management approval for the high-value invoice.\n4. Investigate the conflict between the GST and TDS calculations to ensure that the compliance issues are fully resolved.\n\n**Timeline:**\n\nThe recommended actions should be completed within 3-5 working days, depending on the complexity of the issues and the availability of the required information and approvals. Additionally, GST portal validation indicates potential issues with the seller GSTIN.",
+      "violations": [
+        {
+          "code": "GST_CALCULATION_MISMATCH",
+          "category": "C",
+          "rule_id": "C3",
+          "severity": "HIGH",
+          "description": "GST amount mismatch. Expected 0.0, found 90000.0.",
+          "suggested_action": "Verify GST rate and tax calculation."
+        },
+        {
+          "code": "TDS_AMOUNT_MISMATCH",
+          "category": "D",
+          "rule_id": "D10",
+          "severity": "HIGH",
+          "description": "TDS mismatch. Expected 59000.0, found 0.0.",
+          "suggested_action": "Recalculate TDS as per applicable section and ensure GST treatment is correct."
+        },
+        {
+          "code": "MISSING_HIGH_VALUE_APPROVAL",
+          "category": "E",
+          "rule_id": "E6",
+          "severity": "HIGH",
+          "description": "High-value invoice (> \u20b95,00,000) lacks mandatory approval.",
+          "suggested_action": "Obtain appropriate management approval."
+        }
+      ],
+      "generated_at": "2026-01-18T09:23:04.640260"
+    },
+    {
+      "invoice_id": "INV-2024-0011",
+      "final_status": "REVIEW",
+      "confidence_score": 0.6,
+      "escalate_to_human": true,
+      "recommended_action": "Manual review required.",
+      "reasoning_summary": "**Analysis of Violations:**\n\n1. **GST Calculation Mismatch (Code: GST_CALCULATION_MISMATCH)**:\n   - **Expected GST Amount:** 0.0\n   - **Found GST Amount:** 117000.0\n   - **Severity:** HIGH\n   - **Rule ID:** C3\n   - **Suggested Action:** Verify GST rate and tax calculation.\n\n   The GST calculation seems to be incorrect, indicating a potential error in the GST rate or tax calculation. This could be due to incorrect classification of goods or services, incorrect GST rate, or incorrect calculation of GST.\n\n2. **TDS Amount Mismatch (Code: TDS_AMOUNT_MISMATCH)**:\n   - **Expected TDS Amount:** 76700.0\n   - **Found TDS Amount:** 0.0\n   - **Severity:** HIGH\n   - **Rule ID:** D10\n   - **Suggested Action:** Recalculate TDS as per applicable section and ensure GST treatment is correct.\n\n   The TDS amount seems to be incorrect, indicating a potential error in the TDS calculation. This could be due to incorrect classification of transactions, incorrect TDS rate, or incorrect calculation of TDS.\n\n3. **Missing High-Value Approval (Code: MISSING_HIGH_VALUE_APPROVAL)**:\n   - **Severity:** HIGH\n   - **Rule ID:** E6\n   - **Suggested Action:** Obtain appropriate management approval.\n\n   The invoice amount exceeds \u20b95,00,000, but there is no high-value approval on record. This indicates a potential non-compliance with the high-value approval process.\n\n**Confidence Level:**\n\nBased on the analysis, I would recommend a confidence level of **Medium** (60-70%) for the compliance assessment. The GST calculation mismatch and TDS amount mismatch indicate potential errors in the calculation, which could be due to various reasons such as incorrect classification, incorrect rates, or incorrect calculations. The missing high-value approval indicates a clear non-compliance with the high-value approval process. However, without further investigation and verification, it is difficult to determine the exact cause of the errors.\n\n**Recommendation:**\n\nTo resolve the compliance issues, I recommend the following actions:\n\n1. **Verify GST Rate and Tax Calculation:** Review the GST rate and tax calculation to ensure accuracy.\n2. **Recalculate TDS:** Recalculate the TDS amount as per the applicable section and ensure GST treatment is correct.\n3. **Obtain High-Value Approval:** Obtain the necessary high-value approval for the invoice amount exceeding \u20b95,00,000.\n\n**Confidence Level for Correct Action:**\n\nBased on the analysis, I would recommend a confidence level of **High** (80-90%) for the recommended actions. The suggested actions are based on the identified compliance issues, and with proper verification and investigation, it is likely that the issues can be resolved. Additionally, GST portal validation indicates potential issues with the seller GSTIN.",
+      "violations": [
+        {
+          "code": "GST_CALCULATION_MISMATCH",
+          "category": "C",
+          "rule_id": "C3",
+          "severity": "HIGH",
+          "description": "GST amount mismatch. Expected 0.0, found 117000.0.",
+          "suggested_action": "Verify GST rate and tax calculation."
+        },
+        {
+          "code": "TDS_AMOUNT_MISMATCH",
+          "category": "D",
+          "rule_id": "D10",
+          "severity": "HIGH",
+          "description": "TDS mismatch. Expected 76700.0, found 0.0.",
+          "suggested_action": "Recalculate TDS as per applicable section and ensure GST treatment is correct."
+        },
+        {
+          "code": "MISSING_HIGH_VALUE_APPROVAL",
+          "category": "E",
+          "rule_id": "E6",
+          "severity": "HIGH",
+          "description": "High-value invoice (> \u20b95,00,000) lacks mandatory approval.",
+          "suggested_action": "Obtain appropriate management approval."
+        }
+      ],
+      "generated_at": "2026-01-18T09:23:04.640260"
+    },
+    {
+      "invoice_id": "INV-2024-0012",
+      "final_status": "FAIL",
+      "confidence_score": 0.7,
+      "escalate_to_human": false,
+      "recommended_action": "Reject invoice or request clarification.",
+      "reasoning_summary": "Based on the provided information, I have identified the following compliance issues:\n\n1. **GST Calculation Mismatch**: The expected GST amount is 0.0, but the found GST amount is 50400.0. This indicates a discrepancy in the GST calculation. The reason for this mismatch could be due to incorrect GST rate application, incorrect tax calculation, or incorrect classification of goods/services.\n\n2. **TDS Amount Mismatch**: The expected TDS amount is 33040.0, but the found TDS amount is 0.0. This indicates a discrepancy in the TDS calculation. The reason for this mismatch could be due to incorrect TDS rate application, incorrect tax calculation, or incorrect classification of transactions.\n\n**Confidence Level**: I would recommend a confidence level of 80% for identifying the compliance issues. This is because the severity of the issues is HIGH, and the suggested actions are specific and actionable. However, there might be additional factors or nuances that are not immediately apparent, which could affect the accuracy of the compliance assessment.\n\n**Recommendation**: To resolve the compliance issues, I recommend the following actions:\n\n1. **Verify GST Rate and Tax Calculation**: Review the GST rate applied and the tax calculation to ensure that it is correct. Verify that the correct GST rate is applied to the invoice amount and that the tax calculation is accurate.\n2. **Recalculate TDS as per Applicable Section**: Review the TDS rate applied and the tax calculation to ensure that it is correct. Recalculate the TDS amount as per the applicable section and ensure that it is accurate.\n3. **Ensure GST Treatment is Correct**: Review the GST treatment applied to the invoice to ensure that it is correct. Verify that the correct GST treatment is applied to the invoice amount and that it is accurate.\n\n**Confidence Level for Correct Action**: I would recommend a confidence level of 90% for the recommended actions. This is because the actions are specific and actionable, and they address the root causes of the compliance issues. However, there might be additional factors or nuances that are not immediately apparent, which could affect the accuracy of the compliance assessment. Additionally, GST portal validation indicates potential issues with the seller GSTIN.",
+      "violations": [
+        {
+          "code": "GST_CALCULATION_MISMATCH",
+          "category": "C",
+          "rule_id": "C3",
+          "severity": "HIGH",
+          "description": "GST amount mismatch. Expected 0.0, found 50400.0.",
+          "suggested_action": "Verify GST rate and tax calculation."
+        },
+        {
+          "code": "TDS_AMOUNT_MISMATCH",
+          "category": "D",
+          "rule_id": "D10",
+          "severity": "HIGH",
+          "description": "TDS mismatch. Expected 33040.0, found 0.0.",
+          "suggested_action": "Recalculate TDS as per applicable section and ensure GST treatment is correct."
+        }
+      ],
+      "generated_at": "2026-01-18T09:23:04.640260"
+    },
+    {
+      "invoice_id": "INV-2024-0013",
+      "final_status": "FAIL",
+      "confidence_score": 0.7,
+      "escalate_to_human": false,
+      "recommended_action": "Reject invoice or request clarification.",
+      "reasoning_summary": "Based on the provided information, I can identify the following compliance issues:\n\n1. **GST Calculation Mismatch**: The expected GST amount is 0.0, but the found GST amount is 9600.0. This indicates a discrepancy in the GST calculation. The possible reasons for this mismatch could be:\n\t* Incorrect GST rate applied\n\t* Incorrect tax calculation\n\t* Incorrect classification of goods or services\n2. **TDS Amount Mismatch**: The expected TDS amount is 8960.0, but the found TDS amount is 0.0. This indicates that TDS is not being deducted correctly. The possible reasons for this mismatch could be:\n\t* Incorrect TDS rate applied\n\t* Incorrect tax calculation\n\t* Incorrect classification of transactions\n\n**Conflicting Compliance Issues**: The GST calculation mismatch and TDS amount mismatch are conflicting compliance issues. The GST calculation mismatch suggests that the GST amount is being incorrectly calculated, which could lead to an incorrect TDS amount. On the other hand, the TDS amount mismatch suggests that TDS is not being deducted correctly, which could lead to an incorrect GST amount.\n\n**Correct Action**: To resolve these compliance issues, I recommend the following actions:\n\n1. **Verify GST Rate and Tax Calculation**: Verify the GST rate and tax calculation to ensure that the correct GST amount is being calculated.\n2. **Recalculate TDS**: Recalculate TDS as per the applicable section and ensure that GST treatment is correct.\n3. **Reconcile GST and TDS**: Reconcile the GST and TDS amounts to ensure that they are accurate and compliant with the relevant laws and regulations.\n\n**Confidence Level**: Based on the provided information, I would recommend a confidence level of 70%. This is because the compliance issues are significant and require careful attention to resolve. However, without further investigation and analysis, it is difficult to determine the root cause of the issues and ensure that the correct actions are taken.\n\n**Recommendation**: I recommend that the taxpayer conduct a thorough review of their GST and TDS calculations to ensure that they are accurate and compliant with the relevant laws and regulations. Additionally, I recommend that the taxpayer consult with a tax professional or accountant to ensure that they are meeting their GST and TDS obligations correctly. Additionally, GST portal validation indicates potential issues with the seller GSTIN.",
+      "violations": [
+        {
+          "code": "GST_CALCULATION_MISMATCH",
+          "category": "C",
+          "rule_id": "C3",
+          "severity": "HIGH",
+          "description": "GST amount mismatch. Expected 0.0, found 9600.0.",
+          "suggested_action": "Verify GST rate and tax calculation."
+        },
+        {
+          "code": "TDS_AMOUNT_MISMATCH",
+          "category": "D",
+          "rule_id": "D10",
+          "severity": "HIGH",
+          "description": "TDS mismatch. Expected 8960.0, found 0.0.",
+          "suggested_action": "Recalculate TDS as per applicable section and ensure GST treatment is correct."
+        }
+      ],
+      "generated_at": "2026-01-18T09:23:04.640260"
+    },
+    {
+      "invoice_id": "INV-2024-0014",
+      "final_status": "FAIL",
+      "confidence_score": 0.8,
+      "escalate_to_human": false,
+      "recommended_action": "Reject invoice or request clarification.",
+      "reasoning_summary": "**Compliance Analysis:**\n\nBased on the provided information, the compliance issue revolves around the TDS (Tax Deducted at Source) amount. The expected TDS amount is 8,500.0, but the actual TDS amount is 0.0. This discrepancy suggests a potential non-compliance with the TDS regulations.\n\n**Ambiguity/Conflicting Compliance:**\n\nThe ambiguity lies in the fact that the invoice amount is 85,000.0, and the expected TDS amount is 8,500.0, which is 10% of the invoice amount. However, the actual TDS amount is 0.0, indicating that the deductor (the party deducting TDS) might not have applied the TDS provisions correctly.\n\n**Recommended Correct Action:**\n\nTo resolve this issue, the deductor should recalculate the TDS amount as per the applicable section of the Income-tax Act, 1961, and the GST treatment should be ensured to be correct. The deductor should also ensure that the TDS amount is deducted and deposited with the government within the prescribed time limit.\n\n**Confidence Level:**\n\nBased on the available information, I would recommend a confidence level of 80%. This is because the TDS amount is a critical aspect of compliance, and any discrepancy can lead to severe consequences. However, without further information about the deductor's processes and the specific TDS section applicable to this transaction, it's challenging to assign a higher confidence level.\n\n**Additional Recommendations:**\n\n1. Verify the deductor's processes and procedures to ensure that TDS is being deducted correctly.\n2. Check if the deductor has obtained the necessary PAN (Permanent Account Number) and TAN (Tax Deduction and Collection Account Number) for TDS purposes.\n3. Ensure that the deductor has deposited the TDS amount with the government within the prescribed time limit.\n4. Review the GST treatment to ensure that it is correct and compliant with the GST laws.\n\nBy following these steps, the deductor can ensure that the TDS amount is correctly deducted and deposited, and the GST treatment is compliant with the laws. Additionally, GST portal validation indicates potential issues with the seller GSTIN.",
+      "violations": [
+        {
+          "code": "TDS_AMOUNT_MISMATCH",
+          "category": "D",
+          "rule_id": "D10",
+          "severity": "HIGH",
+          "description": "TDS mismatch. Expected 8500.0, found 0.0.",
+          "suggested_action": "Recalculate TDS as per applicable section and ensure GST treatment is correct."
+        }
+      ],
+      "generated_at": "2026-01-18T09:23:04.640260"
+    },
+    {
+      "invoice_id": "INV-2024-0015",
+      "final_status": "REVIEW",
+      "confidence_score": 0.6,
+      "escalate_to_human": true,
+      "recommended_action": "Manual review required.",
+      "reasoning_summary": "Based on the provided information, I have identified the following compliance issues:\n\n1. **GST Calculation Mismatch**: The expected GST amount is 0.0, but the found GST amount is 216000.0. This discrepancy indicates a potential error in GST rate or tax calculation. The suggested action is to verify the GST rate and tax calculation.\n\n2. **TDS Amount Mismatch**: The expected TDS amount is 141600.0, but the found TDS amount is 0.0. This discrepancy suggests that TDS has not been calculated or deducted correctly. The suggested action is to recalculate TDS as per applicable section and ensure GST treatment is correct.\n\n3. **Missing High-Value Approval**: The invoice amount is greater than \u20b95,00,000, but it lacks mandatory approval. The suggested action is to obtain appropriate management approval.\n\n**Ambiguity or Conflict**:\nThere is a potential conflict between the GST calculation and TDS calculation. If the GST amount is 216000.0, it may indicate that the invoice is subject to GST, which could affect the TDS calculation. However, the expected TDS amount is 141600.0, which is the same as the invoice amount. This discrepancy suggests that TDS has not been calculated or deducted correctly.\n\n**Correct Action**:\nTo resolve these compliance issues, I recommend the following actions:\n\n- Verify the GST rate and tax calculation to ensure accuracy.\n- Recalculate TDS as per applicable section and ensure GST treatment is correct.\n- Obtain appropriate management approval for the high-value invoice.\n\n**Confidence Level**:\nBased on the provided information, I would suggest a confidence level of 80%. This is because there are multiple compliance issues, and resolving them requires verification and recalculation of GST and TDS amounts. However, the confidence level can be increased to 90% if the GST and TDS calculations are verified and found to be accurate, and the management approval is obtained.\n\n**Additional Recommendations**:\nTo ensure accurate compliance, I recommend:\n\n- Conducting a thorough review of the GST and TDS calculations.\n- Verifying the invoice amount and ensuring that it is accurate.\n- Obtaining management approval for the high-value invoice.\n- Documenting the compliance process and any changes made to the GST and TDS calculations. Additionally, GST portal validation indicates potential issues with the seller GSTIN.",
+      "violations": [
+        {
+          "code": "GST_CALCULATION_MISMATCH",
+          "category": "C",
+          "rule_id": "C3",
+          "severity": "HIGH",
+          "description": "GST amount mismatch. Expected 0.0, found 216000.0.",
+          "suggested_action": "Verify GST rate and tax calculation."
+        },
+        {
+          "code": "TDS_AMOUNT_MISMATCH",
+          "category": "D",
+          "rule_id": "D10",
+          "severity": "HIGH",
+          "description": "TDS mismatch. Expected 141600.0, found 0.0.",
+          "suggested_action": "Recalculate TDS as per applicable section and ensure GST treatment is correct."
+        },
+        {
+          "code": "MISSING_HIGH_VALUE_APPROVAL",
+          "category": "E",
+          "rule_id": "E6",
+          "severity": "HIGH",
+          "description": "High-value invoice (> \u20b95,00,000) lacks mandatory approval.",
+          "suggested_action": "Obtain appropriate management approval."
+        }
+      ],
+      "generated_at": "2026-01-18T09:23:04.640260"
+    },
+    {
+      "invoice_id": "INV-2024-0016",
+      "final_status": "FAIL",
+      "confidence_score": 0.7,
+      "escalate_to_human": false,
+      "recommended_action": "Reject invoice or request clarification.",
+      "reasoning_summary": "**Compliance Analysis:**\n\nBased on the provided information, there are two violations:\n\n1. **GST Calculation Mismatch (Code: GST_CALCULATION_MISMATCH)**:\n   - Expected GST amount: 0.0\n   - Found GST amount: 27,000.0\n   - Severity: HIGH\n   - Rule ID: C3\n   - Suggested Action: Verify GST rate and tax calculation.\n\n   This violation indicates that the GST amount calculated is not in line with the expected value of 0.0. This could be due to various reasons such as incorrect GST rate application, incorrect tax calculation, or incorrect classification of goods/services.\n\n2. **TDS Amount Mismatch (Code: TDS_AMOUNT_MISMATCH)**:\n   - Expected TDS amount: 17,700.0\n   - Found TDS amount: 0.0\n   - Severity: HIGH\n   - Rule ID: D10\n   - Suggested Action: Recalculate TDS as per applicable section and ensure GST treatment is correct.\n\n   This violation indicates that the TDS amount calculated is not in line with the expected value of 17,700.0. This could be due to various reasons such as incorrect TDS rate application, incorrect tax calculation, or incorrect classification of income.\n\n**Conflicting Compliance:**\n\nThe compliance is ambiguous or conflicting because the GST amount is not zero, but the TDS amount is also not calculated correctly. This suggests that there might be a conflict between the GST and TDS calculations, or there might be an error in the tax calculation.\n\n**Recommended Action:**\n\nTo resolve these violations, the following steps should be taken:\n\n1. Verify the GST rate and tax calculation to ensure that the GST amount is correctly calculated.\n2. Recalculate the TDS amount as per the applicable section and ensure that the GST treatment is correct.\n3. Reconcile the GST and TDS calculations to ensure that they are consistent and accurate.\n\n**Confidence Level:**\n\nBased on the provided information, I would recommend a confidence level of 70%. This is because the compliance is ambiguous or conflicting, and there might be errors in the tax calculation. However, with proper verification and reconciliation, the compliance can be resolved.\n\n**Additional Recommendations:**\n\nTo ensure accurate compliance, it is recommended to:\n\n1. Review the GST and TDS rates and calculations to ensure that they are correct.\n2. Verify the classification of goods/services and income to ensure that they are correctly classified.\n3. Reconcile the GST and TDS calculations to ensure that they are consistent and accurate.\n4. Consider consulting with a tax expert or seeking professional advice to ensure that the compliance is accurate and up-to-date. Additionally, GST portal validation indicates potential issues with the seller GSTIN.",
+      "violations": [
+        {
+          "code": "GST_CALCULATION_MISMATCH",
+          "category": "C",
+          "rule_id": "C3",
+          "severity": "HIGH",
+          "description": "GST amount mismatch. Expected 0.0, found 27000.0.",
+          "suggested_action": "Verify GST rate and tax calculation."
+        },
+        {
+          "code": "TDS_AMOUNT_MISMATCH",
+          "category": "D",
+          "rule_id": "D10",
+          "severity": "HIGH",
+          "description": "TDS mismatch. Expected 17700.0, found 0.0.",
+          "suggested_action": "Recalculate TDS as per applicable section and ensure GST treatment is correct."
+        }
+      ],
+      "generated_at": "2026-01-18T09:23:04.640260"
+    },
+    {
+      "invoice_id": "INV-2024-0017",
+      "final_status": "REVIEW",
+      "confidence_score": 0.6,
+      "escalate_to_human": true,
+      "recommended_action": "Manual review required.",
+      "reasoning_summary": "Based on the provided information, I will analyze the compliance issues and provide recommendations.\n\n**Ambiguity/Conflicting Compliance:**\n\n1. **GST Calculation Mismatch:** The expected GST amount is 0.0, but the found GST amount is 300,000.0. This discrepancy indicates a potential error in GST rate or tax calculation. However, without further information, it's unclear whether the GST rate is incorrect or if there's an error in the tax calculation.\n2. **TDS Amount Mismatch:** The expected TDS amount is 280,000.0, but the found TDS amount is 0.0. This discrepancy suggests that TDS is not being deducted correctly or is not applicable. However, without further information, it's unclear whether the TDS rate is incorrect or if there's an error in the TDS calculation.\n3. **Missing High-Value Approval:** The invoice amount is greater than \u20b95,00,000, but there's no mention of management approval. This indicates a compliance issue, but it's unclear whether the approval process is incomplete or if there's an error in the approval documentation.\n\n**Correct Action:**\n\n1. **Verify GST Rate and Tax Calculation:** The GST calculation mismatch suggests that the GST rate or tax calculation is incorrect. The correct action is to verify the GST rate and tax calculation to ensure accuracy.\n2. **Recalculate TDS as per Applicable Section:** The TDS amount mismatch suggests that TDS is not being deducted correctly or is not applicable. The correct action is to recalculate TDS as per the applicable section and ensure GST treatment is correct.\n3. **Obtain Appropriate Management Approval:** The missing high-value approval indicates that the invoice lacks mandatory approval. The correct action is to obtain the necessary management approval for the high-value invoice.\n\n**Confidence Level:**\n\nBased on the provided information, I would recommend a confidence level of 70%. The compliance issues are significant, but without further information, it's unclear whether the errors are due to incorrect calculations or incomplete documentation. A confidence level of 70% reflects the uncertainty surrounding the compliance issues.\n\n**Recommendations:**\n\n1. Verify GST rate and tax calculation to ensure accuracy.\n2. Recalculate TDS as per the applicable section and ensure GST treatment is correct.\n3. Obtain the necessary management approval for the high-value invoice.\n4. Review and update the documentation to ensure compliance with GST and TDS regulations.\n\n**Confidence Level Justification:**\n\nThe confidence level is 70% because:\n\n* The compliance issues are significant, with high severity ratings.\n* The expected and found values for GST and TDS are mismatched, indicating potential errors.\n* The missing high-value approval indicates a compliance issue, but the extent of the issue is unclear.\n* Without further information, it's unclear whether the errors are due to incorrect calculations or incomplete documentation.\n\nHowever, the confidence level is not 100% because:\n\n* The compliance issues are not explicitly stated as errors, but rather as discrepancies.\n* The expected and found values for GST and TDS are not explicitly stated as incorrect.\n* The missing high-value approval is not explicitly stated as a compliance issue, but rather as a discrepancy. Additionally, GST portal validation indicates potential issues with the seller GSTIN.",
+      "violations": [
+        {
+          "code": "GST_CALCULATION_MISMATCH",
+          "category": "C",
+          "rule_id": "C3",
+          "severity": "HIGH",
+          "description": "GST amount mismatch. Expected 0.0, found 300000.0.",
+          "suggested_action": "Verify GST rate and tax calculation."
+        },
+        {
+          "code": "TDS_AMOUNT_MISMATCH",
+          "category": "D",
+          "rule_id": "D10",
+          "severity": "HIGH",
+          "description": "TDS mismatch. Expected 280000.0, found 0.0.",
+          "suggested_action": "Recalculate TDS as per applicable section and ensure GST treatment is correct."
+        },
+        {
+          "code": "MISSING_HIGH_VALUE_APPROVAL",
+          "category": "E",
+          "rule_id": "E6",
+          "severity": "HIGH",
+          "description": "High-value invoice (> \u20b95,00,000) lacks mandatory approval.",
+          "suggested_action": "Obtain appropriate management approval."
+        }
+      ],
+      "generated_at": "2026-01-18T09:23:04.640260"
+    },
+    {
+      "invoice_id": "INV-2024-0018",
+      "final_status": "FAIL",
+      "confidence_score": 0.7,
+      "escalate_to_human": false,
+      "recommended_action": "Reject invoice or request clarification.",
+      "reasoning_summary": "**Compliance Analysis:**\n\n1. **GST Calculation Mismatch (Violation code: GST_CALCULATION_MISMATCH)**:\n   - The expected GST amount is 0.0, which suggests that the supplier might be claiming an exemption from GST or the goods/services might be GST-free.\n   - However, the actual GST amount found is -9000.0, which is not possible in a normal GST calculation scenario. This could indicate a calculation error or a deliberate attempt to misrepresent the GST liability.\n   - The compliance is ambiguous because it's unclear whether the supplier has made an error or intentionally misstated the GST amount.\n\n2. **Excessive TDS Amount (Violation code: EXCESSIVE_TDS_AMOUNT)**:\n   - The TDS amount appears excessively high relative to the invoice value, which could indicate a misapplication of the TDS rate or a misunderstanding of the applicable TDS section.\n   - Compliance is conflicting because the TDS amount seems to be higher than expected, but without more information, it's difficult to determine the exact reason.\n\n**Recommended Action:**\n\n1. **Verify GST Rate and Tax Calculation (for GST Calculation Mismatch)**:\n   - Request the supplier to provide a detailed breakdown of the GST calculation, including the GST rate, tax base, and any applicable exemptions or deductions.\n   - Verify that the supplier has correctly applied the GST rate and calculated the GST amount.\n\n2. **Verify TDS Rate and Section (for Excessive TDS Amount)**:\n   - Request the supplier to provide a detailed breakdown of the TDS calculation, including the TDS rate, tax base, and the applicable TDS section.\n   - Verify that the supplier has correctly applied the TDS rate and calculated the TDS amount.\n\n**Confidence Level:**\n\nBased on the available information, I would recommend a **Medium** confidence level for both violations. The GST calculation mismatch seems to be a clear error, but the intention behind it is unclear. The excessive TDS amount is also suspicious, but without more information, it's difficult to determine the exact reason.\n\n**Confidence Level Breakdown:**\n\n- GST Calculation Mismatch: 60% (clear error, but unclear intention)\n- Excessive TDS Amount: 50% (suspicious, but unclear reason)\n\n**Recommendation:**\n\nBased on the analysis, I recommend that the supplier be requested to provide a detailed breakdown of the GST and TDS calculations, and that the compliance officer verify the calculations to ensure accuracy and adherence to the relevant laws and regulations. Additionally, GST portal validation indicates potential issues with the seller GSTIN.",
+      "violations": [
+        {
+          "code": "GST_CALCULATION_MISMATCH",
+          "category": "C",
+          "rule_id": "C3",
+          "severity": "HIGH",
+          "description": "GST amount mismatch. Expected 0.0, found -9000.0.",
+          "suggested_action": "Verify GST rate and tax calculation."
+        },
+        {
+          "code": "EXCESSIVE_TDS_AMOUNT",
+          "category": "D",
+          "rule_id": "D3",
+          "severity": "MEDIUM",
+          "description": "TDS amount appears excessively high relative to the invoice value.",
+          "suggested_action": "Verify TDS rate and section."
+        }
+      ],
+      "generated_at": "2026-01-18T09:23:04.640260"
+    },
+    {
+      "invoice_id": "INV-2024-0019",
+      "final_status": "FAIL",
+      "confidence_score": 0.7,
+      "escalate_to_human": false,
+      "recommended_action": "Reject invoice or request clarification.",
+      "reasoning_summary": "**Compliance Analysis**\n\nBased on the provided invoice details, there are two violations:\n\n1. **MISSING_BUYER_GSTIN**: This violation indicates that the buyer's GSTIN is missing on the invoice. However, the severity is classified as 'MEDIUM'. This could be due to the fact that the buyer's GSTIN might not be applicable for this particular invoice, as per the GST laws. For instance, if the invoice amount is below the threshold limit (e.g., \u20b95,000), the buyer's GSTIN might not be required.\n\n2. **SUBTOTAL_MISMATCH**: This violation indicates that the subtotal on the invoice does not match the expected value of \u20b950,000. The severity is classified as 'HIGH', indicating that this is a critical issue.\n\n**Conflicting Compliance**\n\nThe compliance is ambiguous in the case of the **MISSING_BUYER_GSTIN** violation. While the buyer's GSTIN is missing, it is unclear whether this is a requirement for this particular invoice. The GST laws provide exemptions for certain transactions, and it is essential to verify whether this exemption applies to this invoice.\n\n**Recommended Action**\n\nBased on the provided information, the recommended action is to:\n\n1. Verify whether the buyer's GSTIN is applicable for this invoice.\n2. Investigate the reason for the **SUBTOTAL_MISMATCH** violation and ensure that the subtotal is correctly calculated.\n\n**Confidence Level**\n\nI would recommend a confidence level of 60% for the recommended action. This is because the compliance is ambiguous, and further investigation is required to determine the correct course of action.\n\n**Additional Recommendations**\n\nTo improve compliance and reduce the risk of errors, I would recommend the following:\n\n1. Verify the buyer's GSTIN and ensure that it is correctly mentioned on the invoice.\n2. Double-check the subtotal calculation to ensure that it is accurate.\n3. Review the GST laws and regulations to ensure compliance with the applicable threshold limits and exemptions. Additionally, GST portal validation indicates potential issues with the seller GSTIN.",
+      "violations": [
+        {
+          "code": "MISSING_BUYER_GSTIN",
+          "category": "A",
+          "rule_id": "A7",
+          "severity": "MEDIUM",
+          "description": "Buyer GSTIN is missing on the invoice.",
+          "suggested_action": "Verify whether buyer GSTIN is applicable for this invoice."
+        },
+        {
+          "code": "SUBTOTAL_MISMATCH",
+          "category": "C",
+          "rule_id": "C2",
+          "severity": "HIGH",
+          "description": "Subtotal mismatch. Expected 50000.0, found 0.0.",
+          "suggested_action": "Verify subtotal calculation."
+        }
+      ],
+      "generated_at": "2026-01-18T09:23:04.640260"
+    },
+    {
+      "invoice_id": "INV-2024-0847",
+      "final_status": "FAIL",
+      "confidence_score": 0.7,
+      "escalate_to_human": false,
+      "recommended_action": "Reject invoice or request clarification.",
+      "reasoning_summary": "Based on the provided information, I will analyze the compliance issues and provide recommendations.\n\n**Ambiguity/Conflict:**\nThe compliance is ambiguous due to the presence of two high-severity violations: GST calculation mismatch and TDS amount mismatch. These violations indicate that there might be a discrepancy in the tax treatment of the invoice. The GST calculation mismatch suggests that the GST amount calculated is not zero, which is expected, whereas the TDS amount mismatch indicates that the TDS amount is zero, which is not expected.\n\n**Correct Action:**\nTo resolve the compliance issues, I recommend the following actions:\n\n1. **Verify GST rate and tax calculation**: The GST calculation mismatch suggests that the GST rate or tax calculation might be incorrect. Verify the GST rate and tax calculation to ensure that it is accurate and compliant with the applicable GST laws.\n2. **Recalculate TDS as per applicable section**: The TDS amount mismatch indicates that the TDS amount is zero, which is not expected. Recalculate the TDS amount as per the applicable section of the Income-tax Act, 1961, and ensure that it is correctly deducted and deposited.\n3. **Ensure GST treatment is correct**: Ensure that the GST treatment is correct and compliant with the applicable GST laws. This might involve reviewing the GST invoices, credit notes, and debit notes to ensure that they are correctly accounted for.\n\n**Confidence Level:**\nBased on the provided information, I would recommend a confidence level of 70%. The confidence level is moderate because there are two high-severity violations, and the compliance issues are not clearly resolved. However, the recommended actions can help resolve the compliance issues and ensure that the invoice is compliant with the applicable laws.\n\n**Additional Recommendations:**\n\n* Review the GST invoices, credit notes, and debit notes to ensure that they are correctly accounted for.\n* Verify the GST rate and tax calculation to ensure that it is accurate and compliant with the applicable GST laws.\n* Recalculate the TDS amount as per the applicable section of the Income-tax Act, 1961, and ensure that it is correctly deducted and deposited.\n* Ensure that the GST treatment is correct and compliant with the applicable GST laws.\n\nBy following these recommendations, the compliance issues can be resolved, and the invoice can be ensured to be compliant with the applicable laws. Additionally, GST portal validation indicates potential issues with the seller GSTIN.",
+      "violations": [
+        {
+          "code": "GST_CALCULATION_MISMATCH",
+          "category": "C",
+          "rule_id": "C3",
+          "severity": "HIGH",
+          "description": "GST amount mismatch. Expected 0.0, found 54000.0.",
+          "suggested_action": "Verify GST rate and tax calculation."
+        },
+        {
+          "code": "TDS_AMOUNT_MISMATCH",
+          "category": "D",
+          "rule_id": "D10",
+          "severity": "HIGH",
+          "description": "TDS mismatch. Expected 35400.0, found 0.0.",
+          "suggested_action": "Recalculate TDS as per applicable section and ensure GST treatment is correct."
+        }
+      ],
+      "generated_at": "2026-01-18T09:23:04.641254"
+    },
+    {
+      "invoice_id": "INV-2024-0020",
+      "final_status": "FAIL",
+      "confidence_score": 0.7,
+      "escalate_to_human": false,
+      "recommended_action": "Reject invoice or request clarification.",
+      "reasoning_summary": "Based on the provided information, I can identify the following compliance issues:\n\n1. **GST Calculation Mismatch**: The expected GST amount is 0.0, but the found GST amount is 54,000.0. This indicates a discrepancy in the GST calculation. The reason for this mismatch could be due to incorrect GST rate application, incorrect tax calculation, or incorrect classification of goods/services.\n\n2. **TDS Amount Mismatch**: The expected TDS amount is 35,400.0, but the found TDS amount is 0.0. This indicates a discrepancy in the TDS calculation. The reason for this mismatch could be due to incorrect TDS rate application, incorrect tax calculation, or incorrect classification of goods/services.\n\n**Ambiguity or Conflict**:\nThe compliance issues are ambiguous because the reasons for the GST and TDS calculation mismatches are not explicitly stated. It is unclear whether the GST and TDS rates were applied correctly, or if there was an error in the tax calculation. Additionally, it is unclear whether the goods/services were correctly classified for GST and TDS purposes.\n\n**Recommended Action**:\nTo resolve these compliance issues, I recommend the following actions:\n\n- **Verify GST Rate and Tax Calculation**: The GST rate and tax calculation should be reviewed to ensure that the correct GST rate was applied and the tax calculation was performed correctly.\n- **Recalculate TDS as per Applicable Section**: The TDS should be recalculated as per the applicable section to ensure that the correct TDS rate was applied and the tax calculation was performed correctly.\n- **Ensure GST Treatment is Correct**: The GST treatment should be reviewed to ensure that the goods/services were correctly classified for GST purposes.\n\n**Confidence Level**:\nBased on the provided information, I would assign a confidence level of 60% to the recommended actions. This is because the reasons for the GST and TDS calculation mismatches are not explicitly stated, and there may be additional factors that contributed to these mismatches. However, the recommended actions are based on standard GST and TDS compliance procedures, and are likely to resolve the compliance issues.\n\n**Additional Recommendations**:\nTo improve the confidence level, I recommend the following:\n\n- **Provide Additional Information**: Provide additional information about the GST and TDS rates applied, as well as the tax calculation methods used.\n- **Review GST and TDS Classification**: Review the GST and TDS classification of the goods/services to ensure that they were correctly classified.\n- **Verify Compliance with Applicable Laws**: Verify compliance with applicable laws and regulations, including the GST Act and the Income-tax Act. Additionally, GST portal validation indicates potential issues with the seller GSTIN.",
+      "violations": [
+        {
+          "code": "GST_CALCULATION_MISMATCH",
+          "category": "C",
+          "rule_id": "C3",
+          "severity": "HIGH",
+          "description": "GST amount mismatch. Expected 0.0, found 54000.0.",
+          "suggested_action": "Verify GST rate and tax calculation."
+        },
+        {
+          "code": "TDS_AMOUNT_MISMATCH",
+          "category": "D",
+          "rule_id": "D10",
+          "severity": "HIGH",
+          "description": "TDS mismatch. Expected 35400.0, found 0.0.",
+          "suggested_action": "Recalculate TDS as per applicable section and ensure GST treatment is correct."
+        }
+      ],
+      "generated_at": "2026-01-18T09:23:04.641254"
+    }
+  ]
+}
